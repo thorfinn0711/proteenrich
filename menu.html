@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Full Menu | PRO•TEEN RICH Pure Veg High-Protein Kitchen</title>
+    <meta
+      name="description"
+      content="Explore the full 10-dish pure vegetarian high-protein menu: Crispy Mexican Rice Bowl, Omega Bulk Blend, Sesame Paneer Bowl, Beetroot Wrap, Overnight Oats, and more."
+    />
+    <meta name="theme-color" content="#0d261c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles/tokens.css" />
+    <link rel="stylesheet" href="/styles/global.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a href="#menu-page-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-lockup">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true" style="flex-shrink: 0">
+            <circle cx="20" cy="20" r="19" fill="#0F2B20" stroke="#C9AB6B" stroke-width="1.5" />
+            <path d="M14 27C14 19.5 19.5 13 27.5 12.5C27 20.5 21.5 27 14 27Z" fill="#B9F25C" fill-opacity="0.9" />
+            <path d="M13 28C16.5 23.5 20.5 19.5 25.5 15.5" stroke="#091B14" stroke-width="1.8" stroke-linecap="round" />
+            <circle cx="13" cy="14" r="2.2" fill="#C9AB6B" />
+          </svg>
+          <span class="brand-mark">
+            <span class="brand-title">PRO•TEEN RICH</span>
+            <span class="brand-sub">Pure Veg • Est. 2022</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="/index.html#bestsellers">Best Sellers</a></li>
+            <li>
+              <a
+                href="/menu.html"
+                aria-current="page"
+                style="background: rgba(185, 242, 92, 0.16); color: var(--accent-lime)"
+              >
+                Full Menu
+              </a>
+            </li>
+            <li><a href="/index.html#story">The Founder</a></li>
+            <li><a href="/index.html#roadmap">Coming Soon</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-lime bag-btn" data-open-bag>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+              <path d="M3 6h18" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span>Order</span>
+            <span class="bag-count" aria-hidden="true" data-bag-count>0</span>
+            <span class="visually-hidden" data-bag-sr-count> (0 items in bag)</span>
+          </button>
+
+          <button type="button" class="mobile-menu-btn" id="open-mobile-nav" aria-label="Open navigation menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <dialog id="mobile-nav-dialog" class="nav-dialog" aria-labelledby="mobile-nav-title" closedby="any">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem">
+        <h1 id="mobile-nav-title" style="font-family: var(--font-serif); font-size: 1.35rem">PRO•TEEN RICH</h1>
+        <form method="dialog">
+          <button type="submit" class="dialog-close" aria-label="Close navigation menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </form>
+      </div>
+      <nav aria-label="Mobile">
+        <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem">
+          <li><a href="/menu.html" data-close-mobile-nav style="display: block; padding: 0.75rem 1rem; border-radius: var(--radius-md); background: rgba(22, 59, 45, 0.5); text-decoration: none; font-weight: 600">Full Pure-Veg Menu</a></li>
+          <li><a href="/index.html#bestsellers" data-close-mobile-nav style="display: block; padding: 0.75rem 1rem; border-radius: var(--radius-md); background: rgba(22, 59, 45, 0.5); text-decoration: none; font-weight: 600">Best Sellers</a></li>
+          <li><a href="/index.html#story" data-close-mobile-nav style="display: block; padding: 0.75rem 1rem; border-radius: var(--radius-md); background: rgba(22, 59, 45, 0.5); text-decoration: none; font-weight: 600">Founder Story</a></li>
+          <li><a href="/index.html#roadmap" data-close-mobile-nav style="display: block; padding: 0.75rem 1rem; border-radius: var(--radius-md); background: rgba(22, 59, 45, 0.5); text-decoration: none; font-weight: 600">Coming Soon</a></li>
+          <li><a href="/index.html#faq" data-close-mobile-nav style="display: block; padding: 0.75rem 1rem; border-radius: var(--radius-md); background: rgba(22, 59, 45, 0.5); text-decoration: none; font-weight: 600">Quick Answers</a></li>
+        </ul>
+      </nav>
+    </dialog>
+
+    <main id="top">
+      <section class="menu-page-hero" aria-labelledby="menu-page-heading">
+        <div class="container">
+          <div style="margin-bottom: 1.25rem">
+            <a href="/index.html" class="btn btn-outline-light">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12 19-7-7 7-7" />
+                <path d="M19 12H5" />
+              </svg>
+              Back to Home
+            </a>
+          </div>
+
+          <span class="section-kicker">100% Pure Vegetarian Kitchen</span>
+          <h1 id="menu-page-heading" tabindex="-1" class="hero-title" style="margin-top: 0.55rem">
+            The Full <span class="accent-word">Menu.</span>
+          </h1>
+          <p class="hero-lead" style="margin-bottom: 0">
+            High-protein bowls, wraps, shakes, and morning prep straight from our kitchen and food truck. Tap any dish to inspect ingredients or build your WhatsApp order.
+          </p>
+        </div>
+      </section>
+
+      <section class="surface-light section-pad">
+        <div class="container">
+          <div class="menu-controls-row">
+            <div class="menu-filter-bar" role="group" aria-label="Filter menu by category" style="margin-bottom: 0">
+              <button type="button" class="filter-pill" aria-pressed="true" data-filter-cat="all">All Dishes</button>
+              <button type="button" class="filter-pill" aria-pressed="false" data-filter-cat="toasts-sandwiches">Toasts &amp; Sandwiches</button>
+              <button type="button" class="filter-pill" aria-pressed="false" data-filter-cat="salads-tacos">Salads &amp; Tacos</button>
+              <button type="button" class="filter-pill" aria-pressed="false" data-filter-cat="shakes-smoothies">Shakes &amp; Smoothies</button>
+              <button type="button" class="filter-pill" aria-pressed="false" data-filter-cat="bowls-pasta">Bowls &amp; Pasta</button>
+              <button type="button" class="filter-pill" aria-pressed="false" data-filter-cat="fit-specials">Fit &amp; Specials</button>
+            </div>
+
+            <search class="menu-search-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="menu-search-icon" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <input
+                type="search"
+                id="menu-search"
+                aria-label="Search menu dishes"
+                placeholder="Search paneer, oats, shakes..."
+                class="menu-search-input"
+              />
+            </search>
+          </div>
+
+          <div id="menu-empty-state" class="menu-empty-state" hidden>
+            <p style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.4rem" id="menu-empty-title">
+              No dishes match your search
+            </p>
+            <p style="color: var(--ink-dark-muted); margin-bottom: 1rem">
+              Try clearing your search or switching back to all categories.
+            </p>
+            <button type="button" class="btn btn-dark" id="menu-reset-btn">Show All Dishes</button>
+          </div>
+
+          <div class="menu-grid" id="menu-grid">
+            <article
+              class="dish-card"
+              data-dish-id="peanut-butter-toast"
+              data-category="toasts-sandwiches"
+              data-search="peanut butter toast banana toasted whole wheat bread"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Toasts</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Peanut Butter Toast</h2>
+                  <span class="price-pill">₹99</span>
+                </div>
+                <p class="dish-desc">Banana, Peanut Butter, Toasted Whole Wheat Bread.</p>
+                <ul class="ingredient-pills">
+                  <li>Banana</li>
+                  <li>Peanut Butter</li>
+                  <li>Whole Wheat Bread</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="peanut-butter-toast">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="peanut-butter-toast">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="avocado-toast"
+              data-category="toasts-sandwiches"
+              data-search="avocado toast toasted whole wheat bread guacamole"
+            >
+              <div class="dish-thumb">
+                <picture>
+                  <source type="image/avif" srcset="/images/dishes/02-avocado-protein-toast-480w.avif 480w, /images/dishes/02-avocado-protein-toast-960w.avif 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <source type="image/webp" srcset="/images/dishes/02-avocado-protein-toast-480w.webp 480w, /images/dishes/02-avocado-protein-toast-960w.webp 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <img src="/images/dishes/02-avocado-protein-toast-960w.jpg" srcset="/images/dishes/02-avocado-protein-toast-480w.jpg 480w, /images/dishes/02-avocado-protein-toast-960w.jpg 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Toasted whole wheat bread topped with fresh avocado guacamole" width="960" height="717" loading="lazy" decoding="async" />
+                </picture>
+                <span class="badge-float">Toasts</span>
+              </div>
+              <div class="dish-body">
+                <div class="card-title-row">
+                  <h2 class="dish-title">Avocado Toast</h2>
+                  <span class="price-pill">₹149</span>
+                </div>
+                <p class="dish-desc">Toasted Whole Wheat Bread with Applied Guacamole.</p>
+                <ul class="ingredient-pills">
+                  <li>Whole Wheat Bread</li>
+                  <li>Applied Guacamole</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="avocado-toast">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="avocado-toast">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="multigrain-paneer-fusion"
+              data-category="toasts-sandwiches"
+              data-search="multigrain paneer fusion sandwich capsicum tomato cucumber onion paneer cheese slice hung curd chipotle dip"
+            >
+              <div class="dish-thumb">
+                <picture>
+                  <source type="image/avif" srcset="/images/dishes/08-grilled-panini-pink-shake-480w.avif 480w, /images/dishes/08-grilled-panini-pink-shake-960w.avif 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <source type="image/webp" srcset="/images/dishes/08-grilled-panini-pink-shake-480w.webp 480w, /images/dishes/08-grilled-panini-pink-shake-960w.webp 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <img src="/images/dishes/08-grilled-panini-pink-shake-960w.jpg" srcset="/images/dishes/08-grilled-panini-pink-shake-480w.jpg 480w, /images/dishes/08-grilled-panini-pink-shake-960w.jpg 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Grilled Multigrain Paneer Fusion sandwich served with hung curd and chipotle dip" width="768" height="1376" loading="lazy" decoding="async" />
+                </picture>
+                <span class="badge-float">22g Protein</span>
+              </div>
+              <div class="dish-body">
+                <div class="card-title-row">
+                  <h2 class="dish-title">Multigrain Paneer Fusion</h2>
+                  <span class="price-pill">₹149</span>
+                </div>
+                <p class="dish-desc">
+                  Capsicum, Tomato, Cucumber, Onion, Paneer, Cheese Slice, Bread Spread (Inhouse), Grilled Multigrain Bread. Served with Hung Curd and Chipotle Dip (Inhouse).
+                </p>
+                <ul class="ingredient-pills">
+                  <li>370 kcal</li>
+                  <li>22g Protein</li>
+                  <li>32.5g Carbs</li>
+                  <li>16.5g Fat</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="multigrain-paneer-fusion">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="multigrain-paneer-fusion">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="cheese-corn-sandwich"
+              data-category="toasts-sandwiches"
+              data-search="cheese corn sandwich sweetcorn cheese slice multigrain bread grilled"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Sandwiches</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Cheese Corn Sandwich</h2>
+                  <span class="price-pill">₹149</span>
+                </div>
+                <p class="dish-desc">Sweetcorn, Cheese Slice and Multigrain Bread (Grilled).</p>
+                <ul class="ingredient-pills">
+                  <li>Sweetcorn</li>
+                  <li>Cheese Slice</li>
+                  <li>Grilled Multigrain</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="cheese-corn-sandwich">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="cheese-corn-sandwich">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="peanut-chaat-bowl"
+              data-category="salads-tacos"
+              data-search="peanut chaat bowl roasted peanuts cucumber onion tomato salad"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Salad Bowls</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Peanut Chaat Bowl</h2>
+                  <span class="price-pill">₹139</span>
+                </div>
+                <p class="dish-desc">Roasted Peanuts, Cucumber, Onion and Tomato.</p>
+                <ul class="ingredient-pills">
+                  <li>Roasted Peanuts</li>
+                  <li>Cucumber &amp; Onion</li>
+                  <li>Tomato</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="peanut-chaat-bowl">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="peanut-chaat-bowl">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="saute-vegetables"
+              data-category="salads-tacos"
+              data-search="saute vegetables bell peppers olives jalapeno tofu cherry tomato parsley salad"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Salad Bowls</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Saute Vegetables</h2>
+                  <span class="price-pill">₹269</span>
+                </div>
+                <p class="dish-desc">
+                  Yellow, Green, Red Bell Peppers, Olives, Jalapeño and Tofu Served with Cherry Tomato and Parsley Toppings.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>Bell Peppers</li>
+                  <li>Tofu</li>
+                  <li>Olives &amp; Jalapeño</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="saute-vegetables">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="saute-vegetables">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="green-luxe-platter"
+              data-category="salads-tacos"
+              data-search="green luxe platter guacamole paneer saute veggies sesame seeds salad"
+            >
+              <div class="dish-thumb">
+                <picture>
+                  <source type="image/avif" srcset="/images/dishes/09-sesame-paneer-guac-bowl-480w.avif 480w, /images/dishes/09-sesame-paneer-guac-bowl-960w.avif 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <source type="image/webp" srcset="/images/dishes/09-sesame-paneer-guac-bowl-480w.webp 480w, /images/dishes/09-sesame-paneer-guac-bowl-960w.webp 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <img src="/images/dishes/09-sesame-paneer-guac-bowl-960w.jpg" srcset="/images/dishes/09-sesame-paneer-guac-bowl-480w.jpg 480w, /images/dishes/09-sesame-paneer-guac-bowl-960w.jpg 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Green Luxe Platter with guacamole, paneer, saute veggies, and sesame seeds" width="960" height="960" loading="lazy" decoding="async" />
+                </picture>
+                <span class="badge-float">28g Protein</span>
+              </div>
+              <div class="dish-body">
+                <div class="card-title-row">
+                  <h2 class="dish-title">Green Luxe Platter</h2>
+                  <span class="price-pill">₹299</span>
+                </div>
+                <p class="dish-desc">
+                  Guacamole, Paneer, Saute Veggies (Onion, Capsicum, Cucumber, Sweetcorn) Topped with Sesame Seeds.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>540 Kcal</li>
+                  <li>P-28g</li>
+                  <li>C-31g</li>
+                  <li>F-32g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="green-luxe-platter">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="green-luxe-platter">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="green-pea-tikki-cheese-tacos"
+              data-category="salads-tacos"
+              data-search="green pea tikki cheese tacos paneer multigrain chapati high protein dips"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Tacos · 23g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Green Pea Tikki Cheese Tacos</h2>
+                  <span class="price-pill">₹149</span>
+                </div>
+                <p class="dish-desc">
+                  Green Pea Tikki (Inhouse), Cheese Slice, Paneer, Veggies, Multigrain Chapati (Inhouse), High Protein Dips (Inhouse).
+                </p>
+                <ul class="ingredient-pills">
+                  <li>430 Kcal</li>
+                  <li>P-23g</li>
+                  <li>C-48g</li>
+                  <li>F-12g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="green-pea-tikki-cheese-tacos">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="green-pea-tikki-cheese-tacos">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="rajma-tikki-cheese-tacos"
+              data-category="salads-tacos"
+              data-search="rajma tikki cheese tacos paneer multigrain chapati high protein dips"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Tacos · 22g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Rajma Tikki Cheese Tacos</h2>
+                  <span class="price-pill">₹199</span>
+                </div>
+                <p class="dish-desc">
+                  Rajma Tikki (Inhouse), Cheese Slice, Paneer, Veggies, Multigrain Chapati (Inhouse), High Protein Dips (Inhouse).
+                </p>
+                <ul class="ingredient-pills">
+                  <li>440 Kcal</li>
+                  <li>P-22g</li>
+                  <li>C-52g</li>
+                  <li>F-12g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="rajma-tikki-cheese-tacos">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="rajma-tikki-cheese-tacos">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="omega-bulk-blend-m"
+              data-category="shakes-smoothies"
+              data-search="omega bulk blend shake high protein oats banana fig milk peanut butter pistachio flax chia"
+            >
+              <div class="dish-thumb">
+                <picture>
+                  <source type="image/avif" srcset="/images/dishes/08-grilled-panini-pink-shake-480w.avif 480w, /images/dishes/08-grilled-panini-pink-shake-960w.avif 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <source type="image/webp" srcset="/images/dishes/08-grilled-panini-pink-shake-480w.webp 480w, /images/dishes/08-grilled-panini-pink-shake-960w.webp 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <img src="/images/dishes/08-grilled-panini-pink-shake-960w.jpg" srcset="/images/dishes/08-grilled-panini-pink-shake-480w.jpg 480w, /images/dishes/08-grilled-panini-pink-shake-960w.jpg 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Omega Bulk Blend high-protein shake" width="768" height="1376" loading="lazy" decoding="async" />
+                </picture>
+                <span class="badge-float">Bulk Shake · 38g Protein</span>
+              </div>
+              <div class="dish-body">
+                <div class="card-title-row">
+                  <h2 class="dish-title">Omega Bulk Blend</h2>
+                  <span class="price-pill">M ₹139 · L ₹169</span>
+                </div>
+                <p class="dish-desc">
+                  High Protein Oats, Banana, Fig, Milk, Peanut Butter, Pistachio, Seeds (Flax and Chia).
+                </p>
+                <ul class="ingredient-pills">
+                  <li>860 Kcal</li>
+                  <li>P-38g</li>
+                  <li>C-92g</li>
+                  <li>F-42g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="omega-bulk-blend-m">Add M ₹139</button>
+                  <button type="button" class="btn btn-dark" data-add-dish="omega-bulk-blend-l">Add L ₹169</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="omega-bulk-blend-m">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="power-blend-smoothie-m"
+              data-category="shakes-smoothies"
+              data-search="power blend smoothie chana sattu jaggery walnuts yogurt dates milk chia seeds bulk shake"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Bulk Shakes · 33g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Power Blend Smoothie</h2>
+                  <span class="price-pill">M ₹119 · L ₹159</span>
+                </div>
+                <p class="dish-desc">
+                  Chana Sattu, Jaggery, Walnuts, Yogurt, Dates, Milk and Chia Seeds.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>910 Kcal</li>
+                  <li>P-33g</li>
+                  <li>C-125g</li>
+                  <li>F-31g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="power-blend-smoothie-m">Add M ₹119</button>
+                  <button type="button" class="btn btn-dark" data-add-dish="power-blend-smoothie-l">Add L ₹159</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="power-blend-smoothie-m">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="pineapple-mint-cooler"
+              data-category="shakes-smoothies"
+              data-search="pineapple mint cooler apple greek yogurt honey pudina black salt smoothie"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Smoothies · 10.5g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Pineapple Mint Cooler</h2>
+                  <span class="price-pill">₹179</span>
+                </div>
+                <p class="dish-desc">
+                  Pineapple, Apple, Greek yogurt, Honey, Pudina leaves, Black salt and Water.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>176 kcal</li>
+                  <li>P-10.5g</li>
+                  <li>C-24–28g</li>
+                  <li>F-2g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="pineapple-mint-cooler">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="pineapple-mint-cooler">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="blue-bliss"
+              data-category="shakes-smoothies"
+              data-search="blue bliss high protein oats peanut butter greek yogurt blueberries chia seeds smoothie"
+            >
+              <div class="dish-thumb">
+                <picture>
+                  <source type="image/avif" srcset="/images/dishes/06-blueberry-crunch-bowl-480w.avif 480w, /images/dishes/06-blueberry-crunch-bowl-960w.avif 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <source type="image/webp" srcset="/images/dishes/06-blueberry-crunch-bowl-480w.webp 480w, /images/dishes/06-blueberry-crunch-bowl-960w.webp 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <img src="/images/dishes/06-blueberry-crunch-bowl-960w.jpg" srcset="/images/dishes/06-blueberry-crunch-bowl-480w.jpg 480w, /images/dishes/06-blueberry-crunch-bowl-960w.jpg 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Blue Bliss blueberry Greek yogurt blend" width="896" height="1200" loading="lazy" decoding="async" />
+                </picture>
+                <span class="badge-float">Smoothies · 15g Protein</span>
+              </div>
+              <div class="dish-body">
+                <div class="card-title-row">
+                  <h2 class="dish-title">Blue Bliss</h2>
+                  <span class="price-pill">₹239</span>
+                </div>
+                <p class="dish-desc">
+                  High Protein Oats, Peanut Butter, Greek Yogurt, Blueberries (Organic) and Chia Seeds.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>364 Kcal</li>
+                  <li>P-15g</li>
+                  <li>C-45g</li>
+                  <li>F-16g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="blue-bliss">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="blue-bliss">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="kiwi-dragon-fresh"
+              data-category="shakes-smoothies"
+              data-search="kiwi dragon fresh dragon fruit kiwi apple greek yogurt honey pudina smoothie"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Smoothies · 11.5g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Kiwi Dragon Fresh</h2>
+                  <span class="price-pill">₹249</span>
+                </div>
+                <p class="dish-desc">
+                  Dragon fruit, Kiwi, Apple, Greek yogurt, Honey, Pudina, Black salt and Water.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>219 kcal</li>
+                  <li>P-11.5g</li>
+                  <li>C-38g</li>
+                  <li>F-2g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="kiwi-dragon-fresh">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="kiwi-dragon-fresh">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="pomegranate-berry-blast"
+              data-category="shakes-smoothies"
+              data-search="pomegranate berry blast blueberries pomegranate apple greek yogurt honey pudina smoothie"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Smoothies · 12g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Pomegranate Berry Blast</h2>
+                  <span class="price-pill">₹269</span>
+                </div>
+                <p class="dish-desc">
+                  Blueberries, Pomegranate, Apple, Greek yogurt, Honey, Pudina, Black salt and Chilled water.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>220 kcal</li>
+                  <li>P-12g</li>
+                  <li>C-39g</li>
+                  <li>F-2.5g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="pomegranate-berry-blast">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="pomegranate-berry-blast">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="white-sauce-pasta"
+              data-category="bowls-pasta"
+              data-search="white sauce pasta semolina penne pasta paneer cheese slice olives veggies"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Penne Pasta · 25g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">White Sauce Pasta</h2>
+                  <span class="price-pill">₹209</span>
+                </div>
+                <p class="dish-desc">
+                  Exotic and Indian Veggies, White Sauce (Rice flour and Milk), Semolina Penne Pasta, Cheese Slice, Olives and Paneer.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>480 Kcal</li>
+                  <li>P-25g</li>
+                  <li>C-60g</li>
+                  <li>F-14g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="white-sauce-pasta">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="white-sauce-pasta">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="spinach-pasta-low-fat"
+              data-category="bowls-pasta"
+              data-search="spinach pasta low fat spinach puree semolina penne paneer cheese olives"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Penne Pasta · 23g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Spinach Pasta (Low Fat)</h2>
+                  <span class="price-pill">₹239</span>
+                </div>
+                <p class="dish-desc">
+                  Exotic and Indian Veggies, Spinach Puree (Inhouse), Semolina Penne Pasta, Cheese Slice, Olives and Paneer.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>470 Kcal</li>
+                  <li>P-23g</li>
+                  <li>C-49g</li>
+                  <li>F-9g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="spinach-pasta-low-fat">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="spinach-pasta-low-fat">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="paneer-rice-bowl"
+              data-category="bowls-pasta"
+              data-search="paneer rice bowl white sauce veggies paneer rice"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Rice Bowls · 30g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Paneer Rice Bowl</h2>
+                  <span class="price-pill">₹229</span>
+                </div>
+                <p class="dish-desc">
+                  Exotic and Indian Veggies, White Sauce (Rice flour and milk), Paneer and Rice.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>430 Kcal</li>
+                  <li>P-30g</li>
+                  <li>C-45g</li>
+                  <li>F-12g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="paneer-rice-bowl">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="paneer-rice-bowl">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="mexican-rice-bowl"
+              data-category="bowls-pasta"
+              data-search="mexican rice bowl spinach puree rice paneer chipotle dip high protein dip ragi chips rajma green pea tikki"
+            >
+              <div class="dish-thumb">
+                <picture>
+                  <source type="image/avif" srcset="/images/dishes/07-mexican-rice-bowl-480w.avif 480w, /images/dishes/07-mexican-rice-bowl-960w.avif 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <source type="image/webp" srcset="/images/dishes/07-mexican-rice-bowl-480w.webp 480w, /images/dishes/07-mexican-rice-bowl-960w.webp 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <img src="/images/dishes/07-mexican-rice-bowl-960w.jpg" srcset="/images/dishes/07-mexican-rice-bowl-480w.jpg 480w, /images/dishes/07-mexican-rice-bowl-960w.jpg 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Mexican Rice Bowl with paneer, rice, ragi chips, and inhouse chipotle and high protein dips" width="960" height="717" loading="lazy" decoding="async" />
+                </picture>
+                <span class="badge-float">#1 Best Seller · 32g Protein</span>
+              </div>
+              <div class="dish-body">
+                <div class="card-title-row">
+                  <h2 class="dish-title">Mexican Rice Bowl</h2>
+                  <span class="price-pill">₹319</span>
+                </div>
+                <p class="dish-desc">
+                  Exotic and Indian Veggies, Spinach Puree (Inhouse), Rice, Paneer, Chipotle Dip (Inhouse), High Protein Dip (Inhouse), Ragi Chips, Rajma/Green Pea tikki.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>550 Kcal</li>
+                  <li>P-32g</li>
+                  <li>C-55g</li>
+                  <li>F-18g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="mexican-rice-bowl">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="mexican-rice-bowl">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="paneer-bhurji"
+              data-category="fit-specials"
+              data-search="paneer bhurji onion tomato olive oil whole wheat bread fit favourites"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Fit Favourites · 40g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Paneer Bhurji</h2>
+                  <span class="price-pill">₹229</span>
+                </div>
+                <p class="dish-desc">
+                  Onion, Tomato and Paneer cooked in Olive Oil and served with Whole Wheat Bread.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>500 Kcal</li>
+                  <li>P-40g</li>
+                  <li>C-23g</li>
+                  <li>F-26g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="paneer-bhurji">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="paneer-bhurji">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="shirataki-noodle"
+              data-category="fit-specials"
+              data-search="shirataki noodle tofu peanut butter olive oil iceburg purple cabbage ginger fit favourites"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Fit Favourites · 15g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Shirataki Noodle</h2>
+                  <span class="price-pill">₹349</span>
+                </div>
+                <p class="dish-desc">
+                  Tofu, Shirataki Noodles, Onion, Garlic, Peanut Butter, Olive Oil, Iceburg, Purple Cabbage and Ginger.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>360 Kcal</li>
+                  <li>P-15g</li>
+                  <li>C-10g</li>
+                  <li>F-28g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="shirataki-noodle">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="shirataki-noodle">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="hara-bhara-kebab"
+              data-category="fit-specials"
+              data-search="hara bhara kebab 6pcs green chilli spinach potato tofu cashew high protein dips"
+            >
+              <div class="dish-thumb">
+                <picture>
+                  <source type="image/avif" srcset="/images/dishes/01-hara-bhara-kebab-480w.avif 480w, /images/dishes/01-hara-bhara-kebab-960w.avif 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <source type="image/webp" srcset="/images/dishes/01-hara-bhara-kebab-480w.webp 480w, /images/dishes/01-hara-bhara-kebab-960w.webp 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <img src="/images/dishes/01-hara-bhara-kebab-960w.jpg" srcset="/images/dishes/01-hara-bhara-kebab-480w.jpg 480w, /images/dishes/01-hara-bhara-kebab-960w.jpg 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Six green Hara Bhara Kebabs topped with roasted cashews and served with mint chutney" width="960" height="717" loading="lazy" decoding="async" />
+                </picture>
+                <span class="badge-float">Wholesome Specials</span>
+              </div>
+              <div class="dish-body">
+                <div class="card-title-row">
+                  <h2 class="dish-title">Hara Bhara Kebab (6pcs)</h2>
+                  <span class="price-pill">₹159</span>
+                </div>
+                <p class="dish-desc">
+                  Green Chilli, Spinach, Potato, Tofu, Cashew, Served with High Protein Dips (Inhouse).
+                </p>
+                <ul class="ingredient-pills">
+                  <li>Spinach &amp; Tofu</li>
+                  <li>Cashew</li>
+                  <li>High Protein Dips</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="hara-bhara-kebab">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="hara-bhara-kebab">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="moong-daal-paneer-chilla"
+              data-category="fit-specials"
+              data-search="moong daal paneer chilla veggies curd chipotle dip"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Wholesome Specials · 40g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Moong Daal Paneer Chilla</h2>
+                  <span class="price-pill">₹169</span>
+                </div>
+                <p class="dish-desc">
+                  Moong daal, Paneer, and Veggies served with the Curd and Chipotle Dip (Inhouse).
+                </p>
+                <ul class="ingredient-pills">
+                  <li>500 Kcal</li>
+                  <li>P-40g</li>
+                  <li>C-45g</li>
+                  <li>F-12g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="moong-daal-paneer-chilla">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="moong-daal-paneer-chilla">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="honey-chilli-soya-paneer"
+              data-category="fit-specials"
+              data-search="honey chilli soya paneer soya chunks coriander gravy whole wheat bread"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Wholesome Specials · 36g Protein</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Honey Chilli Soya Paneer</h2>
+                  <span class="price-pill">₹169</span>
+                </div>
+                <p class="dish-desc">
+                  A delicious combination of soya chunks and paneer-coriander gravy, served with one slice of whole wheat bread.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>350 kcal</li>
+                  <li>P-36g</li>
+                  <li>C-35g</li>
+                  <li>F-6g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="honey-chilli-soya-paneer">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="honey-chilli-soya-paneer">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="hummus"
+              data-category="fit-specials"
+              data-search="hummus white chickpea olive oil red paprika falafel tikkis"
+            >
+              <div class="dish-body">
+                <span class="mono-tag" style="color: var(--bg-forest); font-size: 0.72rem; letter-spacing: 0.08em;">Wholesome Specials</span>
+                <div class="card-title-row">
+                  <h2 class="dish-title">Hummus</h2>
+                  <span class="price-pill">₹179</span>
+                </div>
+                <p class="dish-desc">White Chickpea, Olive Oil, Red Paprika served 2 falafel Tikkis.</p>
+                <ul class="ingredient-pills">
+                  <li>White Chickpea</li>
+                  <li>Olive Oil</li>
+                  <li>2 Falafel Tikkis</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="hummus">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="hummus">Quick View</button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="dish-card"
+              data-dish-id="roll"
+              data-category="fit-specials"
+              data-search="roll beetroot roti hara kebab falafel tikki cheese slice tofu veggie high protein dips"
+            >
+              <div class="dish-thumb">
+                <picture>
+                  <source type="image/avif" srcset="/images/dishes/10-beetroot-pink-wrap-480w.avif 480w, /images/dishes/10-beetroot-pink-wrap-960w.avif 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <source type="image/webp" srcset="/images/dishes/10-beetroot-pink-wrap-480w.webp 480w, /images/dishes/10-beetroot-pink-wrap-960w.webp 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" />
+                  <img src="/images/dishes/10-beetroot-pink-wrap-960w.jpg" srcset="/images/dishes/10-beetroot-pink-wrap-480w.jpg 480w, /images/dishes/10-beetroot-pink-wrap-960w.jpg 960w" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Beetroot roti roll pieces served with inhouse high protein dips" width="960" height="717" loading="lazy" decoding="async" />
+                </picture>
+                <span class="badge-float">Wholesome Specials · 18g Protein</span>
+              </div>
+              <div class="dish-body">
+                <div class="card-title-row">
+                  <h2 class="dish-title">Roll</h2>
+                  <span class="price-pill">₹219</span>
+                </div>
+                <p class="dish-desc">
+                  2 Beetroot roti, hara kebab, falafel tikki, Cheese Slice, Tofu and Veggie both served with High Protein Dips (Inhouse).
+                </p>
+                <ul class="ingredient-pills">
+                  <li>489 Kcal</li>
+                  <li>P-18g</li>
+                  <li>C-67g</li>
+                  <li>F-14g</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="roll">Add to Bag</button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="roll">Quick View</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand-lockup" style="margin-bottom: 0.85rem">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true" style="flex-shrink: 0">
+                <circle cx="20" cy="20" r="19" fill="#0F2B20" stroke="#C9AB6B" stroke-width="1.5" />
+                <path d="M14 27C14 19.5 19.5 13 27.5 12.5C27 20.5 21.5 27 14 27Z" fill="#B9F25C" fill-opacity="0.9" />
+                <path d="M13 28C16.5 23.5 20.5 19.5 25.5 15.5" stroke="#091B14" stroke-width="1.8" stroke-linecap="round" />
+                <circle cx="13" cy="14" r="2.2" fill="#C9AB6B" />
+              </svg>
+              <span class="brand-mark">
+                <span class="brand-title">PRO•TEEN RICH</span>
+                <span class="brand-sub">Not just a diet, a lifestyle</span>
+              </span>
+            </div>
+            <p style="color: var(--ink-light-muted); max-width: 40ch; font-size: 0.92rem">
+              100% pure vegetarian high-protein food truck &amp; cloud kitchen crafted by a competitive boxer &amp; certified Functional Nutritionist.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="mono-tag" style="color: var(--accent-lime); margin-bottom: 0.85rem">Navigate</h2>
+            <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem">
+              <li><a href="/index.html#bestsellers">Best Sellers</a></li>
+              <li><a href="/menu.html">Full 26-Dish Menu</a></li>
+              <li><a href="/index.html#story">Founder’s Story</a></li>
+              <li><a href="/index.html#roadmap">Coming Soon</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="mono-tag" style="color: var(--accent-lime); margin-bottom: 0.85rem">Order Direct</h2>
+            <div style="display: grid; gap: 0.7rem; justify-items: start">
+              <button type="button" class="btn btn-lime" data-open-bag>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                </svg>
+                WhatsApp Direct Order
+              </button>
+              <a
+                href="https://maps.app.goo.gl/CHYy3D24JLQExFaG9?g_st=iwb"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-light"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Location
+              </a>
+              <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.45rem">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                @proteenrich
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 PRO•TEEN RICH. Pure Veg High-Protein Kitchen.</span>
+          <span>Free delivery under 3 km</span>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="dish-modal" class="app-dialog" aria-labelledby="dish-modal-title" closedby="any">
+      <div class="dialog-head">
+        <span class="mono-tag" id="dish-modal-badge" style="color: var(--accent-lime)">100% Pure Veg</span>
+        <form method="dialog">
+          <button type="submit" class="dialog-close" aria-label="Close dish details">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </form>
+      </div>
+      <div class="dialog-body" style="display: grid; gap: 1.25rem">
+        <div style="border-radius: var(--radius-md); overflow: hidden; max-height: 22rem" id="dish-modal-media"></div>
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap">
+            <h1 id="dish-modal-title" style="font-family: var(--font-serif); font-size: clamp(1.6rem, 1.3rem + 1vw, 2.2rem); margin-bottom: 0.4rem"></h1>
+            <span id="dish-modal-price" class="mono-tag" style="font-size: 1.15rem; font-weight: 700; color: var(--accent-lime)"></span>
+          </div>
+          <p id="dish-modal-tagline" style="color: var(--accent-gold-soft); font-weight: 600; margin-bottom: 0.75rem"></p>
+          <p id="dish-modal-desc" style="color: var(--ink-light-muted)"></p>
+        </div>
+        <div>
+          <p class="mono-tag" style="color: var(--accent-lime); margin-bottom: 0.6rem">Inside This Bowl / Plate</p>
+          <ul id="dish-modal-ingredients" class="ingredient-pills"></ul>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; padding-top: 0.5rem">
+          <button type="button" class="btn btn-lime" id="dish-modal-add" autofocus>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="M12 5v14" />
+            </svg>
+            Add to Direct Order
+          </button>
+          <form method="dialog">
+            <button type="submit" class="btn btn-outline-light">Close</button>
+          </form>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog id="bag-dialog" class="app-dialog" aria-labelledby="bag-dialog-title" closedby="any">
+      <div class="dialog-head">
+        <div>
+          <span class="mono-tag" style="color: var(--accent-lime); display: block">Direct Cloud Kitchen Order</span>
+          <h1 id="bag-dialog-title" style="font-family: var(--font-serif); font-size: 1.5rem; margin-top: 0.2rem">
+            Your WhatsApp Order Bag
+          </h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="dialog-close" aria-label="Close order bag">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </form>
+      </div>
+      <div class="dialog-body" style="display: grid; gap: 1.25rem">
+        <div id="bag-items-container"></div>
+        <div>
+          <label for="bag-note" style="display: block; font-weight: 600; margin-bottom: 0.45rem; font-size: 0.92rem">
+            Delivery address, slot preference, or nutrition consult request (optional)
+          </label>
+          <textarea
+            id="bag-note"
+            rows="3"
+            class="note-input"
+            placeholder="e.g. Lunch drop at 1:00 PM · Extra mint chutney · Interested in weekly protein plan"
+          ></textarea>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center">
+          <a id="bag-whatsapp-link" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="btn btn-lime" autofocus>
+            Send Order on WhatsApp
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h6v6" />
+              <path d="M10 14 21 3" />
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            </svg>
+          </a>
+          <button type="button" class="btn btn-outline-light" id="bag-copy-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+            </svg>
+            <span id="bag-copy-label">Copy Order Message</span>
+          </button>
+          <button type="button" class="btn btn-outline-light" id="bag-clear-btn" style="margin-left: auto" hidden>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 6h18" />
+              <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" />
+              <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
+            </svg>
+            Clear
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <div id="toast-status" role="status" aria-live="polite" class="visually-hidden"></div>
+  </body>
+</html>

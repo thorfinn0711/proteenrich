@@ -1,0 +1,7 @@
+raw-assets
+package.json
+wrangler.jsonc
+.gitignore
+.assetsignore
+.git
+.DS_Store

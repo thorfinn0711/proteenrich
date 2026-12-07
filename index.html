@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRO•TEEN RICH | Pure Veg High-Protein Kitchen &amp; Lifestyle</title>
+    <meta
+      name="description"
+      content="Not just a diet, but a protein rich lifestyle. 100% pure vegetarian high-protein bowls, wraps, and shakes crafted by a boxer &amp; certified functional nutritionist."
+    />
+    <meta name="theme-color" content="#0d261c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/media/hero-poster.webp"
+      fetchpriority="high"
+      type="image/webp"
+    />
+    <link rel="stylesheet" href="/styles/tokens.css" />
+    <link rel="stylesheet" href="/styles/global.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a href="#hero-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-lockup">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true" style="flex-shrink: 0">
+            <circle cx="20" cy="20" r="19" fill="#0F2B20" stroke="#C9AB6B" stroke-width="1.5" />
+            <path d="M14 27C14 19.5 19.5 13 27.5 12.5C27 20.5 21.5 27 14 27Z" fill="#B9F25C" fill-opacity="0.9" />
+            <path d="M13 28C16.5 23.5 20.5 19.5 25.5 15.5" stroke="#091B14" stroke-width="1.8" stroke-linecap="round" />
+            <circle cx="13" cy="14" r="2.2" fill="#C9AB6B" />
+          </svg>
+          <span class="brand-mark">
+            <span class="brand-title">PRO•TEEN RICH</span>
+            <span class="brand-sub">Pure Veg • Est. 2022</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="#bestsellers">Best Sellers</a></li>
+            <li><a href="/menu.html">Full Menu</a></li>
+            <li><a href="#story">The Founder</a></li>
+            <li><a href="#roadmap">Coming Soon</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-lime bag-btn" data-open-bag>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+              <path d="M3 6h18" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span>Order</span>
+            <span class="bag-count" aria-hidden="true" data-bag-count>0</span>
+            <span class="visually-hidden" data-bag-sr-count> (0 items in bag)</span>
+          </button>
+
+          <button type="button" class="mobile-menu-btn" id="open-mobile-nav" aria-label="Open navigation menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <dialog id="mobile-nav-dialog" class="nav-dialog" aria-labelledby="mobile-nav-title" closedby="any">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem">
+        <h1 id="mobile-nav-title" style="font-family: var(--font-serif); font-size: 1.35rem">PRO•TEEN RICH</h1>
+        <form method="dialog">
+          <button type="submit" class="dialog-close" aria-label="Close navigation menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </form>
+      </div>
+      <nav aria-label="Mobile">
+        <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem">
+          <li><a href="/menu.html" data-close-mobile-nav style="display: block; padding: 0.75rem 1rem; border-radius: var(--radius-md); background: rgba(22, 59, 45, 0.5); text-decoration: none; font-weight: 600">Full Pure-Veg Menu</a></li>
+          <li><a href="#bestsellers" data-close-mobile-nav style="display: block; padding: 0.75rem 1rem; border-radius: var(--radius-md); background: rgba(22, 59, 45, 0.5); text-decoration: none; font-weight: 600">Best Sellers</a></li>
+          <li><a href="#story" data-close-mobile-nav style="display: block; padding: 0.75rem 1rem; border-radius: var(--radius-md); background: rgba(22, 59, 45, 0.5); text-decoration: none; font-weight: 600">Founder Story</a></li>
+          <li><a href="#roadmap" data-close-mobile-nav style="display: block; padding: 0.75rem 1rem; border-radius: var(--radius-md); background: rgba(22, 59, 45, 0.5); text-decoration: none; font-weight: 600">Coming Soon</a></li>
+          <li><a href="#faq" data-close-mobile-nav style="display: block; padding: 0.75rem 1rem; border-radius: var(--radius-md); background: rgba(22, 59, 45, 0.5); text-decoration: none; font-weight: 600">Quick Answers</a></li>
+        </ul>
+      </nav>
+    </dialog>
+
+    <main id="top">
+      <section class="hero-shell" aria-labelledby="hero-heading">
+        <div class="hero-media">
+          <video
+            id="hero-video"
+            class="hero-video"
+            width="1280"
+            height="720"
+            poster="/media/hero-poster.webp"
+            autoplay
+            loop
+            muted
+            playsinline
+            preload="metadata"
+            aria-hidden="true"
+          >
+            <source src="/media/hero-bg.webm" type="video/webm" />
+            <source src="/media/hero-bg.mp4" type="video/mp4" />
+          </video>
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container hero-grid">
+          <div>
+            <div class="hero-sticker">
+              <span class="hero-sticker-dot" aria-hidden="true"></span>
+              <span class="mono-tag">Not just a diet, but a protein rich lifestyle.</span>
+            </div>
+
+            <h1 id="hero-heading" tabindex="-1" class="hero-title">
+              Pure Veg. <span class="accent-word">Zero Guilt.</span> Serious Protein.
+            </h1>
+
+            <p class="hero-lead">
+              Founded by a 2022 State Silver boxer and certified Functional Nutritionist. Fresh cloud-kitchen and food-truck meals built for real fitness goals, without non-veg guilt or third-party app markups.
+            </p>
+
+            <div class="hero-ctas">
+              <button type="button" class="btn btn-lime" data-open-bag>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                </svg>
+                Order Direct on WhatsApp
+              </button>
+              <a href="/menu.html" class="btn btn-outline-light">
+                Explore Full Menu (26 Dishes)
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+              <a
+                href="https://maps.app.goo.gl/CHYy3D24JLQExFaG9?g_st=iwb"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-light"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Location
+              </a>
+            </div>
+
+            <ul class="hero-chips">
+              <li>100% Pure Veg</li>
+              <li>Boxer Founded</li>
+              <li>Functional Nutritionist</li>
+              <li>Direct Delivery</li>
+            </ul>
+          </div>
+
+          <div>
+            <aside class="hero-side-card" aria-label="Featured Best Seller">
+              <div class="hero-side-card-head">
+                <span class="hero-side-pill">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: inline; vertical-align: -1px; margin-right: 4px" aria-hidden="true">
+                    <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+                  </svg>
+                  #1 Best Seller
+                </span>
+                <span class="mono-tag" style="color: var(--accent-gold-soft)">Direct Kitchen</span>
+              </div>
+              <div class="hero-side-thumb">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="/images/dishes/07-mexican-rice-bowl-480w.avif 480w, /images/dishes/07-mexican-rice-bowl-960w.avif 960w"
+                    sizes="(max-width: 700px) 90vw, 380px"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="/images/dishes/07-mexican-rice-bowl-480w.webp 480w, /images/dishes/07-mexican-rice-bowl-960w.webp 960w"
+                    sizes="(max-width: 700px) 90vw, 380px"
+                  />
+                  <img
+                    src="/images/dishes/07-mexican-rice-bowl-960w.jpg"
+                    srcset="/images/dishes/07-mexican-rice-bowl-480w.jpg 480w, /images/dishes/07-mexican-rice-bowl-960w.jpg 960w"
+                    sizes="(max-width: 700px) 90vw, 380px"
+                    alt="Crispy Mexican Rice Bowl topped with tortilla crunch, purple cabbage, white and chipotle sauces beside fresh green mint chutney"
+                    width="960"
+                    height="717"
+                    loading="eager"
+                    decoding="async"
+                    fetchpriority="high"
+                  />
+                </picture>
+              </div>
+              <div class="card-title-row">
+                <h2 class="hero-side-title">Mexican Rice Bowl</h2>
+                <span class="mono-tag" style="color: var(--accent-lime); font-weight: 700">₹319</span>
+              </div>
+              <p class="hero-side-sub">550 Kcal · 32g Protein.</p>
+              <button type="button" class="btn btn-lime" style="width: 100%" data-add-dish="mexican-rice-bowl">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="M12 5v14" />
+                </svg>
+                Add to WhatsApp Bag
+              </button>
+            </aside>
+
+            <div class="hero-controls-bar">
+              <span class="mono-tag" style="color: var(--ink-light-muted)">Food Truck &amp; Cloud Kitchen · Direct Delivery</span>
+              <button type="button" class="video-toggle-btn" id="video-toggle-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-icon-pause>
+                  <rect width="4" height="16" x="6" y="4" />
+                  <rect width="4" height="16" x="14" y="4" />
+                </svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-icon-play hidden>
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+                <span data-video-label>Pause video</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="marquee-band" aria-label="Brand vibe highlights">
+        <div class="marquee-inner">
+          <div class="marquee-track is-animated" id="marquee-track" aria-hidden="true">
+            <span class="marquee-item"><span>CHICKEN &amp; EGGS WHO?</span><span>✦</span></span>
+            <span class="marquee-item"><span>STATE SILVER BOXER ENERGY</span><span>✦</span></span>
+            <span class="marquee-item"><span>NO GUILT. JUST GAINS.</span><span>✦</span></span>
+            <span class="marquee-item"><span>OLD MONEY GREENS. GEN-Z MACROS.</span><span>✦</span></span>
+            <span class="marquee-item"><span>MEXICAN RICE BOWL SUPREMACY</span><span>✦</span></span>
+            <span class="marquee-item"><span>OMEGA BULK BLEND</span><span>✦</span></span>
+            <span class="marquee-item"><span>NO SWIGGY. NO ZOMATO.</span><span>✦</span></span>
+            <span class="marquee-item"><span>NOT JUST A DIET. A LIFESTYLE.</span><span>✦</span></span>
+            <span class="marquee-item"><span>CHICKEN &amp; EGGS WHO?</span><span>✦</span></span>
+            <span class="marquee-item"><span>STATE SILVER BOXER ENERGY</span><span>✦</span></span>
+            <span class="marquee-item"><span>NO GUILT. JUST GAINS.</span><span>✦</span></span>
+            <span class="marquee-item"><span>OLD MONEY GREENS. GEN-Z MACROS.</span><span>✦</span></span>
+            <span class="marquee-item"><span>MEXICAN RICE BOWL SUPREMACY</span><span>✦</span></span>
+            <span class="marquee-item"><span>OMEGA BULK BLEND</span><span>✦</span></span>
+            <span class="marquee-item"><span>NO SWIGGY. NO ZOMATO.</span><span>✦</span></span>
+            <span class="marquee-item"><span>NOT JUST A DIET. A LIFESTYLE.</span><span>✦</span></span>
+          </div>
+          <p class="visually-hidden">
+            CHICKEN &amp; EGGS WHO? | STATE SILVER BOXER ENERGY | NO GUILT. JUST GAINS. | OLD MONEY GREENS. GEN-Z MACROS. | MEXICAN RICE BOWL SUPREMACY | OMEGA BULK BLEND | NO SWIGGY. NO ZOMATO. | NOT JUST A DIET. A LIFESTYLE.
+          </p>
+        </div>
+        <div class="marquee-pause-wrap">
+          <button type="button" class="marquee-pause-btn" id="ticker-toggle-btn" aria-label="Pause ticker">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-ticker-pause>
+              <rect width="4" height="16" x="6" y="4" />
+              <rect width="4" height="16" x="14" y="4" />
+            </svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-ticker-play hidden>
+              <polygon points="6 3 20 12 6 21 6 3" />
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <section id="bestsellers" class="surface-light section-pad">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+              </svg>
+              House Favorites
+            </span>
+            <h2 class="section-title">
+              Start With the <span class="serif-italic">Two Crowd Favorites.</span>
+            </h2>
+            <p class="section-subtitle">
+              Most regulars hit WhatsApp for the same winning combo: one loaded savory bowl and our signature bulk shake.
+            </p>
+          </div>
+
+          <div class="bestsellers-grid">
+            <article class="bestseller-card reveal-on-scroll">
+              <div class="bestseller-media">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="/images/dishes/07-mexican-rice-bowl-480w.avif 480w, /images/dishes/07-mexican-rice-bowl-960w.avif 960w"
+                    sizes="(max-width: 900px) 94vw, 46vw"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="/images/dishes/07-mexican-rice-bowl-480w.webp 480w, /images/dishes/07-mexican-rice-bowl-960w.webp 960w"
+                    sizes="(max-width: 900px) 94vw, 46vw"
+                  />
+                  <img
+                    src="/images/dishes/07-mexican-rice-bowl-960w.jpg"
+                    srcset="/images/dishes/07-mexican-rice-bowl-480w.jpg 480w, /images/dishes/07-mexican-rice-bowl-960w.jpg 960w"
+                    sizes="(max-width: 900px) 94vw, 46vw"
+                    alt="Crispy Mexican Rice Bowl topped with tortilla crunch, purple cabbage, white and chipotle sauces beside fresh green mint chutney"
+                    width="960"
+                    height="717"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+                <span class="badge-float">#1 Best Seller</span>
+              </div>
+              <div class="bestseller-body">
+                <div class="card-title-row">
+                  <h3 class="bestseller-title">Mexican Rice Bowl</h3>
+                  <span class="price-pill">₹319</span>
+                </div>
+                <p class="bestseller-tagline">Calories - 550Kcal, P-32g, C-55g, F-18g</p>
+                <p class="bestseller-desc">
+                  Exotic and Indian Veggies, Spinach Puree (Inhouse), Rice, Paneer, Chipotle Dip (Inhouse), High Protein Dip (Inhouse), Ragi Chips, Rajma/Green Pea tikki.
+                </p>
+                <ul class="ingredient-pills">
+                  <li>Paneer &amp; Rice</li>
+                  <li>Spinach Puree &amp; Ragi Chips</li>
+                  <li>Rajma/Green Pea Tikki</li>
+                  <li>Chipotle &amp; High Protein Dips</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="mexican-rice-bowl">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="M12 5v14" />
+                    </svg>
+                    Add to Order
+                  </button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="mexican-rice-bowl">
+                    Inspect Dish
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="bestseller-card reveal-on-scroll">
+              <div class="bestseller-media">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="/images/dishes/08-grilled-panini-pink-shake-480w.avif 480w, /images/dishes/08-grilled-panini-pink-shake-960w.avif 960w"
+                    sizes="(max-width: 900px) 94vw, 46vw"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="/images/dishes/08-grilled-panini-pink-shake-480w.webp 480w, /images/dishes/08-grilled-panini-pink-shake-960w.webp 960w"
+                    sizes="(max-width: 900px) 94vw, 46vw"
+                  />
+                  <img
+                    src="/images/dishes/08-grilled-panini-pink-shake-960w.jpg"
+                    srcset="/images/dishes/08-grilled-panini-pink-shake-480w.jpg 480w, /images/dishes/08-grilled-panini-pink-shake-960w.jpg 960w"
+                    sizes="(max-width: 900px) 94vw, 46vw"
+                    alt="Char-grilled protein panini triangles with dips beside two bright pink Omega Bulk Blend shakes and the PRO-TEEN RICH menu booklet"
+                    width="768"
+                    height="1376"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+                <span class="badge-float">Bulk Shake · 38g Protein</span>
+              </div>
+              <div class="bestseller-body">
+                <div class="card-title-row">
+                  <h3 class="bestseller-title">Omega Bulk Blend</h3>
+                  <span class="price-pill">M ₹139 · L ₹169</span>
+                </div>
+                <p class="bestseller-tagline">Calories - 860Kcal, P-38g, C-92g, F-42g</p>
+                <p class="bestseller-desc">
+                  High Protein Oats, Banana, Fig, Milk, Peanut Butter, Pistachio, Seeds (Flax and Chia).
+                </p>
+                <ul class="ingredient-pills">
+                  <li>High Protein Oats</li>
+                  <li>Banana &amp; Fig</li>
+                  <li>Peanut Butter &amp; Pistachio</li>
+                  <li>Flax &amp; Chia Seeds</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-dark" data-add-dish="omega-bulk-blend-m">
+                    Add M ₹139
+                  </button>
+                  <button type="button" class="btn btn-dark" data-add-dish="omega-bulk-blend-l">
+                    Add L ₹169
+                  </button>
+                  <button type="button" class="btn btn-outline-dark" data-inspect-dish="omega-bulk-blend-m">
+                    Inspect Dish
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="menu-cta-strip">
+            <div>
+              <span class="mono-tag" style="color: #1c5439; font-weight: 700">26 Pure-Veg Creations</span>
+              <h3 style="font-family: var(--font-serif); font-size: 1.65rem; margin-top: 0.25rem">
+                Want to see every bowl, wrap, oat bowl &amp; snack?
+              </h3>
+              <p style="color: var(--ink-dark-muted); margin-top: 0.25rem">
+                Browse the full menu with live prices, category filters, and search.
+              </p>
+            </div>
+            <a href="/menu.html" class="btn btn-dark">
+              Open Full Menu
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="story" class="story-section section-pad" aria-labelledby="story-heading">
+        <div class="container story-grid">
+          <div class="story-collage">
+            <figure class="story-photo-card" style="margin: 0">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="/images/dishes/05-paneer-wrap-brand-wall-480w.avif 480w, /images/dishes/05-paneer-wrap-brand-wall-960w.avif 960w"
+                  sizes="(max-width: 900px) 52vw, 28vw"
+                />
+                <source
+                  type="image/webp"
+                  srcset="/images/dishes/05-paneer-wrap-brand-wall-480w.webp 480w, /images/dishes/05-paneer-wrap-brand-wall-960w.webp 960w"
+                  sizes="(max-width: 900px) 52vw, 28vw"
+                />
+                <img
+                  src="/images/dishes/05-paneer-wrap-brand-wall-960w.jpg"
+                  srcset="/images/dishes/05-paneer-wrap-brand-wall-480w.jpg 480w, /images/dishes/05-paneer-wrap-brand-wall-960w.jpg 960w"
+                  sizes="(max-width: 900px) 52vw, 28vw"
+                  alt="Loaded grilled paneer wrap held in front of the circular Proteen RICH brand wall logo"
+                  width="768"
+                  height="1376"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption class="story-photo-caption">
+                2.5+ years running our food truck &amp; cloud kitchen
+              </figcaption>
+            </figure>
+            <figure class="story-photo-card" style="margin: 0">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="/images/dishes/03-overnight-protein-oats-480w.avif 480w, /images/dishes/03-overnight-protein-oats-960w.avif 960w"
+                  sizes="(max-width: 900px) 42vw, 22vw"
+                />
+                <source
+                  type="image/webp"
+                  srcset="/images/dishes/03-overnight-protein-oats-480w.webp 480w, /images/dishes/03-overnight-protein-oats-960w.webp 960w"
+                  sizes="(max-width: 900px) 42vw, 22vw"
+                />
+                <img
+                  src="/images/dishes/03-overnight-protein-oats-960w.jpg"
+                  srcset="/images/dishes/03-overnight-protein-oats-480w.jpg 480w, /images/dishes/03-overnight-protein-oats-960w.jpg 960w"
+                  sizes="(max-width: 900px) 42vw, 22vw"
+                  alt="Overnight protein oats bowl with the Proteen Rich lifestyle sticker"
+                  width="768"
+                  height="1376"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption class="story-photo-caption">
+                &ldquo;Not just a diet, but a Protein Rich lifestyle&rdquo;
+              </figcaption>
+            </figure>
+          </div>
+
+          <div>
+            <span class="section-kicker">Founder’s Story · Boxer Turned Nutritionist</span>
+            <h2 id="story-heading" class="section-title" style="margin-top: 0.6rem">
+              From Rail-Thin Boxer to <span class="serif-italic" style="color: var(--accent-lime)">Building the Menu He Needed.</span>
+            </h2>
+            <p style="color: var(--ink-light-muted); font-size: var(--text-body-lg); margin-top: 1rem">
+              Every recipe on this menu started as a fix for my own diet, tested first on my own transformation.
+            </p>
+
+            <div class="milestone-list">
+              <article class="milestone-item">
+                <div class="mono-tag milestone-tag">The Ring · 2022</div>
+                <h3 class="milestone-title">5 to 6 Years in Boxing, State Silver Medalist</h3>
+                <p class="milestone-body">
+                  Spent years training as a competitive boxer where hitting daily protein targets was non-negotiable. Winning State Silver in 2022 pushed the obsession with clean nutrition even further.
+                </p>
+              </article>
+              <article class="milestone-item">
+                <div class="mono-tag milestone-tag">The Gap</div>
+                <h3 class="milestone-title">High Protein Without the Non-Veg Guilt</h3>
+                <p class="milestone-body">
+                  Everyone kept saying chicken and eggs were the only cheap protein options. Veg food outside was either overpriced or plain tasteless, so I started experimenting with my own kitchen recipes.
+                </p>
+              </article>
+              <article class="milestone-item">
+                <div class="mono-tag milestone-tag">The Kitchen</div>
+                <h3 class="milestone-title">From Rail-Thin to Full-Time Nutrition Kitchen</h3>
+                <p class="milestone-body">
+                  Tested every bowl and shake on my own transformation first, got certified as a Functional Nutritionist, balanced a corporate job for 6 months alongside the food truck, and now run Proteen Rich full time.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="surface-light section-pad" aria-labelledby="manifesto-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Old Money Standards · Gen-Z Attitude</span>
+            <h2 id="manifesto-heading" class="section-title">
+              The Rich Club <span class="serif-italic">Code.</span>
+            </h2>
+          </div>
+
+          <div class="manifesto-grid">
+            <article class="quote-card reveal-on-scroll">
+              <blockquote>&ldquo;Eat like you care about your physique next year, not just your cravings tonight.&rdquo;</blockquote>
+              <span class="mono-tag" style="color: #1c5439; font-weight: 700">Old Money Discipline</span>
+            </article>
+            <article class="quote-card reveal-on-scroll">
+              <blockquote>&ldquo;Zero chickens were bothered in the making of these gains.&rdquo;</blockquote>
+              <span class="mono-tag" style="color: #1c5439; font-weight: 700">100% Pure Veg</span>
+            </article>
+            <article class="quote-card reveal-on-scroll">
+              <blockquote>&ldquo;Not a 2-week crash diet. Just absurdly good bowls you actually want to eat twice a day.&rdquo;</blockquote>
+              <span class="mono-tag" style="color: #1c5439; font-weight: 700">Lifestyle Club</span>
+            </article>
+            <article class="quote-card reveal-on-scroll">
+              <blockquote>&ldquo;Ordering directly from the kitchen beats paying 35% extra to a delivery app every single time.&rdquo;</blockquote>
+              <span class="mono-tag" style="color: #1c5439; font-weight: 700">Direct Kitchen Rule</span>
+            </article>
+          </div>
+
+          <div class="direct-banner">
+            <div>
+              <span class="mono-tag" style="color: var(--accent-lime)">Cloud Kitchen + Food Truck</span>
+              <h3 style="font-family: var(--font-serif); font-size: clamp(1.65rem, 1.3rem + 1.4vw, 2.5rem); margin-top: 0.4rem; margin-bottom: 0.65rem">
+                Zero Swiggy. Zero Zomato. Straight From Our Kitchen to Your Door.
+              </h3>
+              <p style="color: var(--ink-light-muted); max-width: 52ch">
+                No 35% app fees. No mystery middlemen. Build your order right here and send it straight to our kitchen on WhatsApp or DM us on Instagram.
+              </p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: flex-start">
+              <button type="button" class="btn btn-lime" data-open-bag>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                </svg>
+                Open Order Bag (<span data-bag-count>0</span>)
+              </button>
+              <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                @proteenrich
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="roadmap" class="roadmap-section section-pad" aria-labelledby="roadmap-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Coming Soon to the Website</span>
+            <h2 id="roadmap-heading" class="section-title">
+              What We&rsquo;re <span class="serif-italic" style="color: var(--accent-lime)">Building Next.</span>
+            </h2>
+            <p class="section-subtitle">
+              Automated macro tracking and slot subscriptions are on the way. Want daily meals or a 1-on-1 nutrition chat today? Ping us directly on WhatsApp.
+            </p>
+          </div>
+
+          <div class="roadmap-grid">
+            <article class="roadmap-card reveal-on-scroll">
+              <span class="mono-tag roadmap-badge">AUTO-LOGGED</span>
+              <h3 class="roadmap-title">Personal Calorie &amp; Macro Profile</h3>
+              <p style="color: var(--ink-light-muted)">
+                Every bowl or shake you order from your profile adds straight to your daily, weekly, and monthly intake summary.
+              </p>
+              <div class="roadmap-meta">Daily · Weekly · Monthly</div>
+            </article>
+            <article class="roadmap-card reveal-on-scroll">
+              <span class="mono-tag roadmap-badge">TIME SLOTS</span>
+              <h3 class="roadmap-title">Daily Meal Subscriptions</h3>
+              <p style="color: var(--ink-light-muted)">
+                Pick your meals and lock in fresh prep windows. Made to order before dispatch so nothing sits around.
+              </p>
+              <div class="roadmap-meta">Breakfast by 4 AM · Lunch by 10 AM · Dinner by 4–5 PM</div>
+            </article>
+            <article class="roadmap-card reveal-on-scroll">
+              <span class="mono-tag roadmap-badge">1-ON-1 CONSULT</span>
+              <h3 class="roadmap-title">Talk to a Functional Nutritionist</h3>
+              <p style="color: var(--ink-light-muted)">
+                Book a direct chat or call slot with the founder to align your bowls, shakes, and training recovery.
+              </p>
+              <div class="roadmap-meta">Chat &amp; Call Slots</div>
+            </article>
+          </div>
+
+          <div style="margin-top: 2.25rem; display: flex; flex-wrap: wrap; gap: 0.9rem">
+            <a
+              href="https://wa.me/919999999999?text=Hey%20Proteen%20Rich!%20I'd%20love%20to%20book%20a%20Functional%20Nutritionist%20chat%2Fcall%20slot%20or%20inquire%20about%20daily%20protein%20meal%20plans."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-lime"
+            >
+              Book Functional Nutritionist Chat / Call
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="surface-light section-pad" aria-labelledby="faq-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Quick Answers</span>
+            <h2 id="faq-heading" class="section-title">Before You Order.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" name="proteen-faq">
+              <summary>Is everything on the menu 100% vegetarian?</summary>
+              <div class="faq-answer">
+                <p>Yes. Everything is core veg right now, with no eggs and no meat. Every recipe is built to hit real protein goals while tasting genuinely great.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="proteen-faq">
+              <summary>Why are you not on Swiggy or Zomato?</summary>
+              <div class="faq-answer">
+                <p>We deliver directly from our cloud kitchen and food truck so food reaches you fresher, portions stay generous, and you skip third-party app markups.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="proteen-faq">
+              <summary>What should a first-timer order?</summary>
+              <div class="faq-answer">
+                <p>Go straight for our two most ordered items: the Crispy Mexican Rice Bowl for a full meal, and the Omega Bulk Blend.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="proteen-faq">
+              <summary>How do meal subscriptions and nutrition calls work right now?</summary>
+              <div class="faq-answer">
+                <p>While the full website tracker and booking slots are being built out, you can ping us directly on WhatsApp to set up daily meals or grab a 1-on-1 call slot.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand-lockup" style="margin-bottom: 0.85rem">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true" style="flex-shrink: 0">
+                <circle cx="20" cy="20" r="19" fill="#0F2B20" stroke="#C9AB6B" stroke-width="1.5" />
+                <path d="M14 27C14 19.5 19.5 13 27.5 12.5C27 20.5 21.5 27 14 27Z" fill="#B9F25C" fill-opacity="0.9" />
+                <path d="M13 28C16.5 23.5 20.5 19.5 25.5 15.5" stroke="#091B14" stroke-width="1.8" stroke-linecap="round" />
+                <circle cx="13" cy="14" r="2.2" fill="#C9AB6B" />
+              </svg>
+              <span class="brand-mark">
+                <span class="brand-title">PRO•TEEN RICH</span>
+                <span class="brand-sub">Not just a diet, a lifestyle</span>
+              </span>
+            </div>
+            <p style="color: var(--ink-light-muted); max-width: 40ch; font-size: 0.92rem">
+              100% pure vegetarian high-protein food truck &amp; cloud kitchen crafted by a competitive boxer &amp; certified Functional Nutritionist.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="mono-tag" style="color: var(--accent-lime); margin-bottom: 0.85rem">Navigate</h2>
+            <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem">
+              <li><a href="#bestsellers">Best Sellers</a></li>
+              <li><a href="/menu.html">Full 26-Dish Menu</a></li>
+              <li><a href="#story">Founder’s Story</a></li>
+              <li><a href="#roadmap">Coming Soon</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="mono-tag" style="color: var(--accent-lime); margin-bottom: 0.85rem">Order Direct</h2>
+            <div style="display: grid; gap: 0.7rem; justify-items: start">
+              <button type="button" class="btn btn-lime" data-open-bag>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                </svg>
+                WhatsApp Direct Order
+              </button>
+              <a
+                href="https://maps.app.goo.gl/CHYy3D24JLQExFaG9?g_st=iwb"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-light"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Location
+              </a>
+              <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.45rem">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                @proteenrich
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 PRO•TEEN RICH. Pure Veg High-Protein Kitchen.</span>
+          <span>Free delivery under 3 km</span>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="dish-modal" class="app-dialog" aria-labelledby="dish-modal-title" closedby="any">
+      <div class="dialog-head">
+        <span class="mono-tag" id="dish-modal-badge" style="color: var(--accent-lime)">100% Pure Veg</span>
+        <form method="dialog">
+          <button type="submit" class="dialog-close" aria-label="Close dish details">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </form>
+      </div>
+      <div class="dialog-body" style="display: grid; gap: 1.25rem">
+        <div style="border-radius: var(--radius-md); overflow: hidden; max-height: 22rem" id="dish-modal-media"></div>
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap">
+            <h1 id="dish-modal-title" style="font-family: var(--font-serif); font-size: clamp(1.6rem, 1.3rem + 1vw, 2.2rem); margin-bottom: 0.4rem"></h1>
+            <span id="dish-modal-price" class="mono-tag" style="font-size: 1.15rem; font-weight: 700; color: var(--accent-lime)"></span>
+          </div>
+          <p id="dish-modal-tagline" style="color: var(--accent-gold-soft); font-weight: 600; margin-bottom: 0.75rem"></p>
+          <p id="dish-modal-desc" style="color: var(--ink-light-muted)"></p>
+        </div>
+        <div>
+          <p class="mono-tag" style="color: var(--accent-lime); margin-bottom: 0.6rem">Inside This Bowl / Plate</p>
+          <ul id="dish-modal-ingredients" class="ingredient-pills"></ul>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; padding-top: 0.5rem">
+          <button type="button" class="btn btn-lime" id="dish-modal-add" autofocus>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="M12 5v14" />
+            </svg>
+            Add to Direct Order
+          </button>
+          <form method="dialog">
+            <button type="submit" class="btn btn-outline-light">Close</button>
+          </form>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog id="bag-dialog" class="app-dialog" aria-labelledby="bag-dialog-title" closedby="any">
+      <div class="dialog-head">
+        <div>
+          <span class="mono-tag" style="color: var(--accent-lime); display: block">Direct Cloud Kitchen Order</span>
+          <h1 id="bag-dialog-title" style="font-family: var(--font-serif); font-size: 1.5rem; margin-top: 0.2rem">
+            Your WhatsApp Order Bag
+          </h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="dialog-close" aria-label="Close order bag">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </form>
+      </div>
+      <div class="dialog-body" style="display: grid; gap: 1.25rem">
+        <div id="bag-items-container"></div>
+        <div>
+          <label for="bag-note" style="display: block; font-weight: 600; margin-bottom: 0.45rem; font-size: 0.92rem">
+            Delivery address, slot preference, or nutrition consult request (optional)
+          </label>
+          <textarea
+            id="bag-note"
+            rows="3"
+            class="note-input"
+            placeholder="e.g. Lunch drop at 1:00 PM · Extra mint chutney · Interested in weekly protein plan"
+          ></textarea>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center">
+          <a id="bag-whatsapp-link" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="btn btn-lime" autofocus>
+            Send Order on WhatsApp
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h6v6" />
+              <path d="M10 14 21 3" />
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            </svg>
+          </a>
+          <button type="button" class="btn btn-outline-light" id="bag-copy-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+            </svg>
+            <span id="bag-copy-label">Copy Order Message</span>
+          </button>
+          <button type="button" class="btn btn-outline-light" id="bag-clear-btn" style="margin-left: auto" hidden>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 6h18" />
+              <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" />
+              <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
+            </svg>
+            Clear
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <div id="toast-status" role="status" aria-live="polite" class="visually-hidden"></div>
+  </body>
+</html>
